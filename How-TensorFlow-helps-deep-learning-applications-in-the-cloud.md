@@ -39,4 +39,4 @@ Dean said enterprise architects can leverage four approaches to get started with
 * Use an existing machine learning model and fine-tune it for enterprise data.
 * Develop a new machine learning model that leverages the TensorFlow library.
 
-"These models are making a big difference. If you are not considering how to use neural networks in your vision or understanding project, you probably should be," Dean concluded.
+
