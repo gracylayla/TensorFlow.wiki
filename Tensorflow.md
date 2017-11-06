@@ -1,4 +1,4 @@
-Tensorflow is not a Machine Learning specific library, instead, is a general purpose computation library that represents computations with graphs. Its core is implemented in C++ and there are also bindings for different languages. The bindings for the Go programming language, differently from the Python ones, are a useful tool not only for using Tensorflow in Go but also for understanding how [Tensorflow](https://mindmajix.com/tensorflow-training)is implemented under the hood.
+Tensorflow is not a Machine Learning specific library, instead, is a general purpose computation library that represents computations with graphs. Its core is implemented in C++ and there are also bindings for different languages. The bindings for the Go programming language, differently from the Python ones, are a useful tool not only for using Tensorflow in Go but also for understanding how [Tensorflow](https://mindmajix.com/tensorflow-training) is implemented under the hood.
 
 Tensorflow is an interface for expressing machine learning algorithms, and an implementation for executing such algorithms.
 
